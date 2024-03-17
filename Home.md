@@ -22,7 +22,7 @@
 ![image](https://github.com/pavithra-it21/7376212IT198/assets/95203443/683fd56d-79d4-4360-9e76-335660f8f065)
 **11)** _Created a file named hello.go_
 ![image](https://github.com/pavithra-it21/7376212IT198/assets/95203443/01f7121f-1232-4d07-a7fb-1f18a73c0bc9)
-**12) _Hello world program was done_
+**12)** _Hello world program was done_
 ![image](https://github.com/pavithra-it21/7376212IT198/assets/95203443/14fccf76-4c30-41f8-aaee-7afb40e7ddb2)
 ![image](https://github.com/pavithra-it21/7376212IT198/assets/95203443/22c6355f-9402-4c8c-91ca-eec7a179ba2e)
 
