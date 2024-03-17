@@ -32,3 +32,5 @@ Welcome to the 7376212IT198 wiki!
 
 ![image](https://github.com/pavithra-it21/7376212IT198/assets/95203443/a7c4e1ba-fe74-4252-8ce3-2a934b9c1bac)
 
+9) Created a account in postman.
+![postman account](https://github.com/pavithra-it21/7376212IT198/assets/95203443/3fbf893d-abfa-4b8b-8b05-58dfdfc61526)
