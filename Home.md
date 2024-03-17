@@ -66,5 +66,9 @@
 **19)** _Pushing image to docker._
 ![image](https://github.com/pavithra-it21/7376212IT198/assets/95203443/a3a0e957-24ab-4aa2-879a-1cfc6e4e8e03)
 
+**20)** _Pushed to docker hub-output._
+![image](https://github.com/pavithra-it21/7376212IT198/assets/95203443/6fbf84b6-23c8-45f7-8fdd-56290fc156db)
+
+
 
 
