@@ -57,6 +57,8 @@
 **16)** _Docker intro._
 ![image](https://github.com/pavithra-it21/7376212IT198/assets/95203443/3fd666cd-cc54-4bef-8837-66aa3968c509)
 
+**17)** _Size of the docker.-
+![image](https://github.com/pavithra-it21/7376212IT198/assets/95203443/8cbd07d4-d17d-485d-acd9-64c617428370)
 
 
 
