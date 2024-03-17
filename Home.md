@@ -54,6 +54,8 @@
 ![image](https://github.com/pavithra-it21/7376212IT198/assets/95203443/4fa72514-2bab-4521-973c-7de375301de3)
 ![image](https://github.com/pavithra-it21/7376212IT198/assets/95203443/d60da434-ec45-4320-a197-db993aaa3879)
 
+**16)** _Docker intro._
+![image](https://github.com/pavithra-it21/7376212IT198/assets/95203443/3fd666cd-cc54-4bef-8837-66aa3968c509)
 
 
 
