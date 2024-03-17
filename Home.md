@@ -60,6 +60,11 @@
 **17)** _Size of the docker.-
 ![image](https://github.com/pavithra-it21/7376212IT198/assets/95203443/8cbd07d4-d17d-485d-acd9-64c617428370)
 
+**18)** _creating image._
+![image](https://github.com/pavithra-it21/7376212IT198/assets/95203443/a894effb-49be-4e57-8747-5c9c1196e421)
+
+**19)** _Pushing image to docker._
+![image](https://github.com/pavithra-it21/7376212IT198/assets/95203443/a3a0e957-24ab-4aa2-879a-1cfc6e4e8e03)
 
 
 
