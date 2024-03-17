@@ -25,5 +25,16 @@
 **12)** _Hello world program was done_
 ![image](https://github.com/pavithra-it21/7376212IT198/assets/95203443/14fccf76-4c30-41f8-aaee-7afb40e7ddb2)
 ![image](https://github.com/pavithra-it21/7376212IT198/assets/95203443/22c6355f-9402-4c8c-91ca-eec7a179ba2e)
+**13)** _mkdir and cd_
+![image](https://github.com/pavithra-it21/7376212IT198/assets/95203443/ca2d41fa-9bc5-41d4-8e03-cd8f034ed6f4)
+**14)** _Tested in postman and browers_
+![image](https://github.com/pavithra-it21/7376212IT198/assets/95203443/ff9ef684-472c-4e3b-965a-ce8ed04bbfc8)
+**15)** _Added extra code for practice._
+![image](https://github.com/pavithra-it21/7376212IT198/assets/95203443/5a176919-14a3-406a-b453-120032b6302d)
+**16)** _Output of the practiced code._
+![image](https://github.com/pavithra-it21/7376212IT198/assets/95203443/7c20f247-8583-411a-a6ff-6a90b6edb8c6)
+![image](https://github.com/pavithra-it21/7376212IT198/assets/95203443/46476c21-9713-43e3-94a6-acaa67fee23d)
+
+
 
 
