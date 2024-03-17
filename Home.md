@@ -17,3 +17,10 @@ Welcome to the 7376212IT198 wiki!
 
 6) Downloaded postman application.
 ![image](https://github.com/pavithra-it21/7376212IT198/assets/95203443/5bc3d8bf-5cbb-4e37-8838-351ea65eb84e)
+
+7) Downloaded docker desktop.
+![image](https://github.com/pavithra-it21/7376212IT198/assets/95203443/c9e37d70-9bb5-46d9-b9ea-2a46ff378858)
+
+8) Postman extension added in vscode
+![image](https://github.com/pavithra-it21/7376212IT198/assets/95203443/a7c4e1ba-fe74-4252-8ce3-2a934b9c1bac)
+
