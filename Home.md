@@ -34,7 +34,8 @@
 **16)** _Output of the practiced code._
 ![image](https://github.com/pavithra-it21/7376212IT198/assets/95203443/7c20f247-8583-411a-a6ff-6a90b6edb8c6)
 ![image](https://github.com/pavithra-it21/7376212IT198/assets/95203443/46476c21-9713-43e3-94a6-acaa67fee23d)
-
+**15)** _End point tested in brower._
+![image](https://github.com/pavithra-it21/7376212IT198/assets/95203443/4fa72514-2bab-4521-973c-7de375301de3)
 
 
 
