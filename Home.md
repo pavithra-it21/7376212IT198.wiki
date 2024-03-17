@@ -71,7 +71,7 @@
 
 **21)** _Pushing code in github._
 ![image](https://github.com/pavithra-it21/7376212IT198/assets/95203443/8df5e0a5-1457-40ed-b621-9b19a08e5871)
-
+![image](https://github.com/pavithra-it21/7376212IT198/assets/95203443/c9c490b7-9f40-48df-8ea5-3d3a2a32a738)
 
 
 
